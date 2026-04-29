@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<RCC>
+    <qresource prefix="/text">
+        <file alias="resources/data/create_db.sql">resources/data/create_db.sql</file>
+        <file alias="full_dose">resources/data/select_dose.sql</file>
+        <file alias="group_dose">resources/data/group_dose.sql</file>
+        <file alias="user_dose">resources/data/user_dose.sql</file>
+        <file alias="bygroup_dose">resources/data/bygroup_dose.sql</file>
+        <file alias="help">resources/data/help.pdf</file>
+        <file alias="last_date_measure">resources/data/getLastMeasureDate.sql</file>
+        <file alias="full_btw_dose">resources/data/full_btw_dose.sql</file>
+        <file alias="group_btw_dose">resources/data/group_btw_dose.sql</file>
+        <file alias="learn_db_12cnii">resources/data/create_db_learn.sql</file>
+        <file alias="learn_db_52025">resources/data/create_db_learn52025.sql</file>
+    </qresource>
+    <qresource prefix="/icon">
+        <file alias="resources/icons/application_edit.png">resources/icons/application_edit.png</file>
+        <file alias="resources/icons/application_link.png">resources/icons/application_link.png</file>
+        <file alias="resources/icons/bullet_blue.png">resources/icons/bullet_blue.png</file>
+        <file alias="resources/icons/calculator.png">resources/icons/calculator.png</file>
+        <file alias="resources/icons/calculator_add.png">resources/icons/calculator_add.png</file>
+        <file alias="resources/icons/calculator_edit.png">resources/icons/calculator_edit.png</file>
+        <file alias="resources/icons/calculator_link.png">resources/icons/calculator_link.png</file>
+        <file alias="resources/icons/cancel.png">resources/icons/cancel.png</file>
+        <file alias="resources/icons/control_left.png">resources/icons/control_left.png</file>
+        <file alias="resources/icons/control_right.png">resources/icons/control_right.png</file>
+        <file alias="resources/icons/cross.png">resources/icons/cross.png</file>
+        <file alias="resources/icons/exclamation.png">resources/icons/exclamation.png</file>
+        <file alias="resources/icons/female.png">resources/icons/female.png</file>
+        <file alias="resources/icons/group.png">resources/icons/group.png</file>
+        <file alias="resources/icons/group_add.png">resources/icons/group_add.png</file>
+        <file alias="resources/icons/group_delete.png">resources/icons/group_delete.png</file>
+        <file alias="resources/icons/group_edit.png">resources/icons/group_edit.png</file>
+        <file alias="resources/icons/link.png">resources/icons/link.png</file>
+        <file alias="resources/icons/link_break.png">resources/icons/link_break.png</file>
+        <file alias="resources/icons/male.png">resources/icons/male.png</file>
+        <file alias="resources/icons/onebit_34.png">resources/icons/onebit_34.png</file>
+        <file alias="resources/icons/pencil.png">resources/icons/pencil.png</file>
+        <file alias="resources/icons/plus.png">resources/icons/plus.png</file>
+        <file alias="resources/icons/printer.png">resources/icons/printer.png</file>
+        <file alias="resources/icons/tick.png">resources/icons/tick.png</file>
+        <file alias="resources/icons/user.png">resources/icons/user.png</file>
+        <file alias="resources/icons/user_add.png">resources/icons/user_add.png</file>
+        <file alias="resources/icons/user_delete.png">resources/icons/user_delete.png</file>
+        <file alias="resources/icons/user_edit.png">resources/icons/user_edit.png</file>
+        <file alias="resources/icons/user_red.png">resources/icons/user_red.png</file>
+        <file alias="resources/appico/windows.ico">resources/appico/windows.ico</file>
+    </qresource>
+</RCC>
